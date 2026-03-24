@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+pymongo
+python-Levenshtein
+sentence-transformers
+torch
